@@ -2,7 +2,7 @@ package models.nws
 
 // JSON decoding with Circe
 import io.circe.Decoder
-import io.circe.generic.semiauto._
+import io.circe.generic.semiauto._ // deriveDecoder
 
 final case class ForecastResponse(
   properties: ForecastProperties

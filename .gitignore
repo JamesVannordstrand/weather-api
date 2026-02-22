@@ -12,3 +12,6 @@ project/project/target/
 
 # VS Code
 .vscode/
+
+# intellij
+.idea/

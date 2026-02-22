@@ -1,19 +1,11 @@
 package services
 
-import cats.effect.IO
-import cats.syntax.all._
-import java.time.OffsetDateTime
+import cats.syntax.all._ // lift
+import cats.effect.IO // IO monad
+import org.http4s.client.Client // http client
 import models.nws
 import models.forecast
-import cats.effect.IO
 import clients.NwsClient
-import org.http4s.client.Client
-import org.http4s._
-import org.http4s.circe._
-import io.circe.Json
-import java.time.OffsetDateTime
-import models.forecast.TemperatureCharacterization
-import models.forecast.TemperatureCharacterization._
 import services.ForecastLogic
 
 class ForecastService(client: Client[IO]) {
